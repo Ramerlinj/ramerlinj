@@ -65,6 +65,13 @@
 [![GitHub Streak](https://readme-streak-stats-sigma.vercel.app?user=ramerlinj&theme=dark)](https://git.io/streak-stats)
 
 ---
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ramerlinj&label=Profile%20views&color=0e75b6&style=flat" alt="ramerlinj" /> </p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=ramerlinj&label=Profile%20views&color=0e75b6&style=flat" alt="ramerlinj" />
+  <a href="https://hub.xerj.org/contributors/Ramerlinj">
+    <img src="https://hub.xerj.org/contributors/Ramerlinj/badge.svg" alt="XERJ Corpus Hub contributor" />
+  </a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+
