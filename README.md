@@ -1,77 +1,141 @@
-# 💫 Sobre Mí:
-¡Hola, soy Ramerlin! 👋<br><br>Soy un Desarrollador Front End Junior apasionado por crear interfaces web intuitivas, responsivas y visualmente atractivas. Me encanta transformar ideas en código y aprender nuevas tecnologías para mejorar mis habilidades cada día.
+<div align="center">
 
+<a href="https://github.com/Ramerlinj">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
+    <img src="assets/banner-light.v9.svg" width="960" alt="Perfil de Ramerlin">
+  </picture>
+</a>
 
-## 🌐 Redes sociales:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ramerlin) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramerlinc@gmail.com) 
+<br>
 
-# 💻 stack de tecnologias :
+<a href="https://github.com/Ramerlinj">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=26&amp;duration=2600&amp;pause=900&amp;color=7B68EE&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Ramerlin+%E2%80%94+Front-End+Developer;JavaScript+%7C+TypeScript+%7C+React+%7C+Next.js;HTML+%7C+CSS+%7C+Tailwind+%7C+Astro;Always+learning+and+building" alt="Animated banner with Ramerlin profile">
+</a>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="32" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="32" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" height="32" alt="eslint logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="32" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="32" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="32" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="32" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="32" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="32" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="32" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="32" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="32" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="32" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="32" alt="slack logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="32" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="linux logo"  />
+<img src="https://komarev.com/ghpvc/?username=ramerlinj&style=flat&color=7b68ee&label=profile+views" alt="profile views">
+
 </div>
 
-# 📊 GitHub Stats:
-[![GitHub Streak](https://readme-streak-stats-sigma.vercel.app?user=ramerlinj&theme=dark)](https://git.io/streak-stats)
-
 ---
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ramerlinj&label=Profile%20views&color=0e75b6&style=flat" alt="ramerlinj" />
-  <a href="https://hub.xerj.org/contributors/Ramerlinj">
-    <img src="https://hub.xerj.org/contributors/Ramerlinj/badge.svg" alt="XERJ Corpus Hub contributor" />
-  </a>
+
+## `$ whoami`
+
+<p align="center">
+  <img src="assets/whoami-citypop.svg" width="960" alt="Terminal city-pop profile card for Ramerlin">
 </p>
 
+<br>
 
+<div align="center">
 
+## `$ cat tech-stack.yaml`
 
+<table border="1" cellpadding="14" bgcolor="#17171c">
+  <thead>
+    <tr>
+      <th colspan="2" align="left"><code>ramerlinj:~$ cat tech-stack.yaml</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top"><code>├─ ✦ languages:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=js,ts,python,cs" alt="JavaScript, TypeScript, Python and C#"><br>
+        <sub><code>JavaScript · TypeScript · Python · C#</code></sub>
+      </td>
+      <td width="50%" valign="top"><code>├─ ◈ frontend:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,astro" alt="HTML, CSS, React, Next.js, Tailwind, Bootstrap and Astro"><br>
+        <sub><code>HTML · CSS · React · Next.js · Tailwind · Bootstrap · Astro</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top"><code>├─ ⚙ backend:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=nodejs,fastapi,firebase,postgres,mongodb" alt="Node.js, FastAPI, Firebase, PostgreSQL and MongoDB"><br>
+        <sub><code>Node.js · FastAPI · Firebase · PostgreSQL · MongoDB</code></sub>
+      </td>
+      <td valign="top"><code>├─ ▣ data_storage:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase" alt="PostgreSQL, MongoDB and Firebase"><br>
+        <sub><code>PostgreSQL · MongoDB · Firebase</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top"><code>├─ ⌁ tooling:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=git,github,npm,bash,vscode" alt="Git, GitHub, npm, Bash and VS Code"><br>
+        <sub><code>npm · Git · GitHub · ESLint · Jira · Slack · Bash</code></sub>
+      </td>
+      <td valign="top"><code>╰─ ◉ environment:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=linux,vscode,figma,godot" alt="Linux, VS Code, Figma and Godot"><br>
+        <sub><code>Linux · VS Code · Figma · Godot · Canva</code></sub>
+      </td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2"><code>status: learning&nbsp;&nbsp;·&nbsp;&nbsp;environment: development</code></td>
+    </tr>
+  </tfoot>
+</table>
+
+</div>
+
+---
+
+## `$ ls skills/`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
+    <img src="assets/radar-light.svg" width="390" alt="Web dev skill radar">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+    <img src="assets/radar-langs-light.svg" width="370" alt="Language stack radar">
+  </picture>
+</p>
+
+<p align="center"><sub><code>signals: web_dev_skill_radar · language_stack_radar · status: healthy</code></sub></p>
+
+---
+
+## `$ cat github-stats.json`
+
+<div align="center">
+
+<a href="https://git.io/streak-stats">
+  <img src="https://readme-streak-stats-sigma.vercel.app?user=ramerlinj&theme=dark" alt="GitHub Streak">
+</a>
+
+<a href="https://hub.xerj.org/contributors/Ramerlinj">
+  <img src="https://hub.xerj.org/contributors/Ramerlinj/badge.svg" alt="XERJ Corpus Hub contributor">
+</a>
+
+</div>
+
+---
+
+<!-- SOCIALS -->
+## `$ connect --socials`
+
+<div align="center">
+
+<a href="https://github.com/Ramerlinj">
+  <img src="https://img.shields.io/badge/GitHub-7b68ee?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>&nbsp;&nbsp;
+<a href="https://instagram.com/ramerlin">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>&nbsp;&nbsp;
+<a href="mailto:ramerlinc@gmail.com">
+  <img src="https://img.shields.io/badge/Email-c7a4f5?style=for-the-badge&logo=gmail&logoColor=1a1a2e" alt="Email">
+</a>
+
+</div>
+
+<br>
+<br>
+
+<div align="center">
+<sub>Made with 💜 and lots of coffee · @Ramerlinj</sub>
+</div>
